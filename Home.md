@@ -4,8 +4,10 @@
 * A collection of scripts to setup and maintain one or more Ethereum 2.0 Proof of Stake nodes
 * Playbooks to keep your uptime as high as possible
 * Create, load and manage your validator accounts
+* Completely transparent to users, [ansible](https://www.ansible.com/)-scripts are easy to read
 
 ### What prysm-ansible isn't
 * A secure setup. It only supports basic security.
 * Supporting every OS, every hardware and every use-case
 
+Start by [setting up a node](https://github.com/stefa2k/prysm-ansible/wiki/Node-setup)!
