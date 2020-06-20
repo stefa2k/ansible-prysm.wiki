@@ -42,6 +42,9 @@ all:
       ansible_password: secret # user's password
 ```
 
+### Edit settings
+Take a look at the `prysm-ansible/vars/vars.yaml` and modify the settings to your needs.
+
 ## Run your first `ansible-playbook`
 Jump into the `prysm-ansible` directory. To install [docker](https://www.docker.com/), [prysm-docker-compose](https://github.com/stefa2k/prysm-docker-compose) & [ethdo](https://github.com/wealdtech/ethdo) simply run:
 ```
