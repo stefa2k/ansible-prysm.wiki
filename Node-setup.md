@@ -43,7 +43,7 @@ all:
 ```
 
 ## Run your first `ansible-playbook`
-Jump into the `prysm-ansible` directory. To install docker & [prysm-docker-compose](https://github.com/stefa2k/prysm-docker-compose) simply run:
+Jump into the `prysm-ansible` directory. To install docker, [prysm-docker-compose](https://github.com/stefa2k/prysm-docker-compose) & [ethdo](https://github.com/wealdtech/ethdo) simply run:
 ```
 ansible-playbook -i inventory.eth2.yaml docker.yaml eth2node.yaml
 ```
