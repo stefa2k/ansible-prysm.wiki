@@ -14,4 +14,5 @@ ansible-playbook -i inventory.eth2.yaml validator-wallets.yaml
 This will do a couple of things:
 1. Create your valiator wallet if it doesn't exist
 2. Set up as much validator accounts as you specified in `validator_accounts`
-3. Copies the validator wallet with its accounts to your validator's datadir
+3. Write a file named `depositdata` in your prysm-user's home directory
+4. Copies the validator wallet with its accounts to your validator's datadir
