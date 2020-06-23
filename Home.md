@@ -14,3 +14,4 @@
 * Start by [setting up a node](https://github.com/stefa2k/prysm-ansible/wiki/Node-setup)
 * Continue and [create a withdrawal wallet & account](https://github.com/stefa2k/prysm-ansible/wiki/Create-withdrawal-wallet)
 * Then [create a validator wallet & as many accounts as you want](https://github.com/stefa2k/prysm-ansible/wiki/Create-validator-wallet)
+* [Send funds to your valiator accounts](https://github.com/stefa2k/prysm-ansible/wiki/Deposit-Ether-to-your-validators) in order to activate them
