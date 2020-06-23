@@ -10,4 +10,6 @@
 * A secure setup. It only supports basic security.
 * Supporting every OS, every hardware and every use-case
 
-Start by [setting up a node](https://github.com/stefa2k/prysm-ansible/wiki/Node-setup)!
+## Steps
+* Start by [setting up a node](https://github.com/stefa2k/prysm-ansible/wiki/Node-setup)
+* Continue and [create a withdrawal wallet & account](https://github.com/stefa2k/prysm-ansible/wiki/Create-withdrawal-wallet)
