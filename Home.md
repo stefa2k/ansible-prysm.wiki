@@ -10,7 +10,7 @@
 * A secure setup. It only supports basic security.
 * Supporting every OS, every hardware and every use-case
 
-## Steps
+## Steps to setup a Ethereum 2.0 staking node and start staking
 * Start by [setting up a node](https://github.com/stefa2k/prysm-ansible/wiki/Node-setup)
 * Continue and [create a withdrawal wallet & account](https://github.com/stefa2k/prysm-ansible/wiki/Create-withdrawal-wallet)
 * Then [create a validator wallet & as many accounts as you want](https://github.com/stefa2k/prysm-ansible/wiki/Create-validator-wallet)
@@ -21,3 +21,6 @@ See how to [start the validator](https://github.com/stefa2k/prysm-docker-compose
 ```
 docker-compose up -d validator
 ```
+
+## Advanced topics
+* [High-Availability OS, ethdo, pdc Update](https://github.com/stefa2k/prysm-ansible/wiki/HA-os,-ethdo,-pdc-update)
