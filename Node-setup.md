@@ -1,5 +1,6 @@
 ### Requirements
 * Computer with any Linux distribution supporting `apt`, e. g. Ubuntu, Debian
+* Docker & docker-compose
 * Ansible
 * Basic knowledge of IT (SSH, container, networking, shell, ...)
 
@@ -46,8 +47,8 @@ all:
 Take a look at the `prysm-ansible/vars/vars.yaml` and modify the settings to your needs.
 
 ## Run your first `ansible-playbook`
-Jump into the `prysm-ansible` directory. To install [docker](https://www.docker.com/), [prysm-docker-compose](https://github.com/stefa2k/prysm-docker-compose) & [ethdo](https://github.com/wealdtech/ethdo) simply run:
+Jump into the `prysm-ansible` directory. To install [prysm-docker-compose](https://github.com/stefa2k/prysm-docker-compose) & [ethdo](https://github.com/wealdtech/ethdo) simply run:
 ```
-ansible-playbook -i inventory.eth2.yaml docker.yaml eth2node.yaml
+ansible-playbook -i inventory.eth2.yaml eth2node.yaml
 ```
 This starts `geth` (ETH1) and after successful syncing also `beacon-chain` (ETH2).
